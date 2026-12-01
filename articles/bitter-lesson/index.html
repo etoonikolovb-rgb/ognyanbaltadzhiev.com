@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who builds the structure: the engineer or the method? – Ognyan Baltadzhiev</title>
-<meta name="description" content="The bitter lesson read outside AI: who builds the structure, the engineer in advance or the method from the data. One documentation project as the case.">
+<meta name="description" content="Who builds the structure: the engineer in advance, or a general method from the data? A 2019 lesson from computing research, read as engineering practice.">
 <link rel="canonical" href="https://ognyanbaltadzhiev.com/articles/bitter-lesson/">
 <meta name="author" content="Ognyan Baltadzhiev">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Who builds the structure: the engineer or the method?">
-<meta property="og:description" content="Hours spent on hand-made structure stay on one ship. Hours spent on a test carry over.">
+<meta property="og:description" content="Hours spent on hand-made structure do not carry over. Hours spent on a test do.">
 <meta property="og:image" content="https://ognyanbaltadzhiev.com/photo.jpg">
 <meta property="og:url" content="https://ognyanbaltadzhiev.com/articles/bitter-lesson/">
 <meta property="article:published_time" content="2027-02-25">
@@ -24,7 +24,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Who builds the structure: the engineer or the method?",
-  "description": "Hours spent on hand-made structure stay on one ship. Hours spent on a test carry over.",
+  "description": "Hours spent on hand-made structure do not carry over. Hours spent on a test do.",
   "datePublished": "2027-02-25",
   "dateModified": "2027-02-25",
   "inLanguage": "en",
@@ -32,7 +32,7 @@
   "mainEntityOfPage": "https://ognyanbaltadzhiev.com/articles/bitter-lesson/",
   "image": "https://ognyanbaltadzhiev.com/photo.jpg",
   "author": { "@type": "Person", "@id": "https://ognyanbaltadzhiev.com/#person", "name": "Ognyan Baltadzhiev", "url": "https://ognyanbaltadzhiev.com/" },
-  "about": ["General methods and hand-built structure", "Technical documentation", "Test criteria", "Engineering practice", "Marine electrical engineering"]
+  "about": ["General methods and hand-built structure", "Test criteria", "Engineering practice", "Marine electrical engineering"]
 }
 </script>
 
@@ -118,37 +118,40 @@
     <div class="col">
       <p class="kicker"><span>Article &middot;</span><time datetime="2027-02-25">Published 25 February 2027</time><span>&middot; ~5 min read</span></p>
       <h1>Who builds the structure: the engineer or the method?</h1>
-      <p class="dek">Hours spent on hand-made structure stay on one ship. Hours spent on a test carry over.</p>
+      <p class="dek">Hours spent on hand-made structure do not carry over. Hours spent on a test do.</p>
     </div>
   </div>
 </div>
 
 <div class="wrap">
 <article class="body col">
-  <p>An engineer starts a documentation tool for his own job: thousands of pages of scanned manuals, to be made searchable. Months later the computer has done its part, and the tool is still not finished. The reason was written down in 2019, in a field that has nothing to do with ships.</p>
+  <p>Every engineer makes the same choice many times: build the structure by hand, from what is already known, or let a general method find it. A short paper from 2019, written in a field far from electrical engineering, shows how that choice has ended over 70 years.</p>
 
   <h2><span class="n">01</span>The lesson, as written</h2>
-  <p>In <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" rel="noopener">&ldquo;The Bitter Lesson&rdquo;</a> (2019), Richard Sutton looks back over 70 years of AI research. General methods that get better as computing power grows, search and learning, have beaten methods built on human expert knowledge. It happened in chess, in Go, in speech recognition and in computer vision. The order is always the same. The hand-built method wins first. Then it stalls. In the end it holds progress back, because the effort is already invested in it and the system built around it is harder to hand over to a general method. Each time, the people who had built their knowledge in were disappointed by what replaced it. That is the bitter part.</p>
+  <p>In <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html" rel="noopener">&ldquo;The Bitter Lesson&rdquo;</a> (2019), Richard Sutton looks back over 70 years of research on making computers play, listen and see. General methods that get better as computing power grows, search and learning, have beaten methods built on human expert knowledge. It happened in chess, in Go, in speech recognition and in computer vision. The order is always the same. The hand-built method wins first. Then it stalls. In the end it holds progress back, because the effort is already invested in it and the system built around it is harder to hand over to a general method. Each time, the people who had built their knowledge in were disappointed by what replaced it. That is the bitter part.</p>
 
   <h2><span class="n">02</span>In plain words</h2>
   <div class="call"><p>Statistical methods backed by more computing power win against knowledge-based methods.</p></div>
-  <p>Outside AI the question is wider. Who builds the structure: the engineer, in advance, or the method, from the data?</p>
+  <p>Outside that field the question is wider. Who builds the structure: the engineer, in advance, or the method, from the data?</p>
   <p>The person who writes the rules from his own head is betting that his picture of the world is complete. It never is. A system needs good approximations of a complicated world, and the paper says where they should come from: &ldquo;the search for them should be by our methods, not by us.&rdquo;</p>
 
   <h2><span class="n">03</span>A common misreading</h2>
-  <p>The misreading comes from daily use. Over months of using AI assistants for personal needs, one thing keeps showing: more context makes the answers worse, not better. It is easy to decide that this is the bitter lesson.</p>
-  <p>It is not. The effect is real, but it has a different cause: a long input buries the relevant part. The bitter lesson is not about how much information goes in. It is about who designs the structure.</p>
-  <p>The instinct was right and the explanation was wrong. More hand-fed material was not the answer, but the reason had to come from somewhere else. The paper supplied what the instinct lacked: 70 years of cases.</p>
+  <p>One everyday observation looks like the same lesson. Give a general-purpose tool more and more background, and the answer gets worse, not better. After months of seeing this, the conclusion comes easily: less input from the person is better, and that must be what the paper says.</p>
+  <p>It is not. Three different things are mixed together here.</p>
+  <p><strong>The observation is about quantity.</strong> A long input buries the relevant part. The cure is selection: less material, but the right part of it.</p>
+  <p><strong>The lesson is about authorship.</strong> It does not ask how much goes in. It asks who designs the structure the method has to work inside.</p>
+  <p><strong>The instinct is common to both.</strong> A person's own additions are not automatically an improvement. That instinct is right. The explanation attached to it was wrong, and an instinct with the wrong explanation gives no guidance on what to do next. The paper supplies what the instinct lacked: 70 years of cases.</p>
 
-  <h2><span class="n">04</span>One case: a documentation tool</h2>
-  <p>Back to the engineer and his manuals. His own hours went into three things: tailoring file names, inventing a folder grouping that existed only in his head, and hunting file by file, across many chats, for better scanning methods. None of that work carries over to the next ship.</p>
-  <p>The computer spent more than 120 hours on OCR. That was the right kind of cost. The machine paid, not the person, and the result improves when the machine improves.</p>
-  <p>One observation made the difference visible. Within six weeks, a model's reading of raw scanned pages improved noticeably, with no work from the engineer. In the same six weeks the hand-made structure did not improve at all.</p>
-  <p>The advice had been there from the start. Both AI assistants used on the project kept saying the same thing: make the simplest thing that works, and add a feature only after its need is proved. The engineer kept reading about new approaches and asking to include them. The project is still not finished.</p>
-  <p>The clearest sign was the pass criterion. It measured whether the output matched the index imagined in advance, not whether the tool could work. It was rewritten into something a script can count. A count has no opinion about the folder layout. Either the answer is found on the right page, or it is not.</p>
+  <h2><span class="n">04</span>How it shows in practice</h2>
+  <p>The lesson appears as a few relations. They hold in any work where a person and a general method share a task.</p>
+  <p><strong>Two kinds of cost.</strong> A person's hours and computing work are both spent, but not in the same currency. Computing work is paid by the machine, and it gets cheaper. Its result improves when the machine improves. A person's hours are paid once and buy only what was made.</p>
+  <p><strong>Structure that does not transfer.</strong> Naming schemes, groupings and categories invented in one head fit one case. They describe how one person pictured the material, not the material. On the next case the work starts again.</p>
+  <p><strong>Two rates of improvement.</strong> A general method gets better while its user does nothing. Hand-made structure gets better only when someone works on it again. The difference can show within weeks. Over years it decides the result.</p>
+  <p><strong>Simplicity against appetite.</strong> The sound approach is well known: make the simplest thing that works, and add a part only after its need is proved. The opposite pull is to read about a new approach and want it included. Each addition is more hand-built structure, and the work does not get finished.</p>
+  <p><strong>What the test measures.</strong> A pass criterion can quietly test the wrong thing: whether the output matches the picture imagined in advance, instead of whether the system works. The first rewards agreement with its author. The second can be counted by a script, and a count has no opinion about anyone's picture.</p>
 
   <h2><span class="n">05</span>The same choice elsewhere</h2>
-  <p>None of this is special to software.</p>
+  <p>None of this is special to one field.</p>
   <ul>
     <li><strong>An alarm index.</strong> A hand-written index for a ship's monitoring system is one person's view of one ship. Full-text search over every alarm list works on any ship.</li>
     <li><strong>Controller tuning.</strong> Gains set by hand from the maker's table are right for the plant as the maker imagined it. A self-tuning controller adjusts its own gains from the measured response, and follows the plant as it changes.</li>
@@ -157,13 +160,13 @@
   </ul>
 
   <h2><span class="n">06</span>Where the lesson stops</h2>
-  <p>The paper rests on one assumption: computing power keeps growing and getting cheaper. On a ship that assumption fails. The computer on board is fixed, and internet access is limited.</p>
-  <p>So some prepared structure stays: the text layer from OCR, exact page numbers, file paths. Either it must be exact, or the small offline tools cannot do without it. A protection relay is the same kind of case. Its settings come from the coordination study and must act the same way every time. Nobody wants it to learn.</p>
+  <p>The paper rests on one assumption: computing power keeps growing and getting cheaper. Where computing power is limited, or internet access is limited, that assumption fails. The general method cannot be given more, so it cannot be left to find everything by itself.</p>
+  <p>Then some prepared structure stays: exact references, exact locations, anything a small offline tool cannot do without. Structure also stays wherever the result must be exact every time. A protection relay is that kind of case. Its settings come from the coordination study and must act the same way every time. Nobody wants it to learn.</p>
   <p>The lesson is not &ldquo;never build structure&rdquo;. It is: do not put hours into structure that is expected to be smarter than the general method.</p>
 
   <h2>What to take from it</h2>
-  <p>Machine time gets cheaper. An engineer's hours do not. Hours put into hand-made structure buy something that stays exactly as good as the day it was made, on the ship it was made for.</p>
-  <p>A test is different. The same questions can be put to the next tool and the next model, and the way of testing carries over to the next ship.</p>
+  <p>Computing work gets cheaper. An engineer's hours do not. Hours put into hand-made structure buy something that stays exactly as good as the day it was made, for the case it was made for.</p>
+  <p>A test is different. The same questions can be put to the next tool and the next method, and the way of testing carries over to the next case.</p>
   <p>Put the knowledge into the test and the examples, not into the rules. Write down the right answers. Let the method find its own way to them, and judge it by the test. Keep rules only for what must be exact every time.</p>
 
   <div class="card">
